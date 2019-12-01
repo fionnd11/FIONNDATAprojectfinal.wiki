@@ -1,0 +1,2 @@
+this is where you create players and add them to the database, all files are saved to mongo db and can be edited and deleted. There is a search bar outlined in a gold colour on this page too, you can use that to search for players that you have created on the database!
+<img width="960" alt="ReadMe2" src="https://user-images.githubusercontent.com/43648375/69921956-6f652580-148f-11ea-8268-26bb58870ea5.PNG">
