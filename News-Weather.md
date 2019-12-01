@@ -1,2 +1,0 @@
-Here i have implemented a news API to keep the user updated with the most recent premier league stats, the API is from the twitter page and is updated very regularly 
-<img width="960" alt="ReadMe4" src="https://user-images.githubusercontent.com/43648375/69922113-10a0ab80-1491-11ea-87d6-b021356bd154.PNG">
